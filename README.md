@@ -97,7 +97,12 @@ Sentiment-Analysis-App/
 ```
 
 ---
+## 📊 Dataset
 
+IMDB Movie Reviews Dataset (50K labeled reviews)
+
+Download from:
+https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews
 ## ⚙️ Installation
 
 Clone the repository:
